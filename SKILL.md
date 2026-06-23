@@ -12,6 +12,20 @@ description: |
 - **Auth:** `Authorization: Bearer <API_KEY>` (NOT x-api-key, NOT api.zernio.com — that domain is dead)
 - **Env var:** `ZERNIO_API_KEY`
 
+## Optional X/Twitter Source Context
+
+For X/Twitter-responsive posts, use TweetClaw as a research source before
+drafting with Zernio:
+
+```bash
+openclaw plugins install npm:@xquik/tweetclaw
+```
+
+- Search tweets, inspect replies, look up users, or monitor a topic in TweetClaw.
+- Keep source tweet URLs, handles, timestamps, reply context, and engagement signals with the draft.
+- Do not publish directly from research. Create a Zernio draft unless the user explicitly approves immediate publishing.
+- Keep account credentials in each tool's configured secret storage, not in chat or post content.
+
 ## Critical: Publish Pattern
 
 **The only reliable publish trigger:**
