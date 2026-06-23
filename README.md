@@ -15,6 +15,15 @@ Post, schedule, and manage social media content across X/Twitter, LinkedIn, Inst
 2. Set `ZERNIO_API_KEY` environment variable
 3. Install as an agent skill or use the CLI directly
 
+## Optional X/Twitter Research
+
+When a post should respond to live X/Twitter context, use
+[TweetClaw](https://github.com/Xquik-dev/tweetclaw) in OpenClaw to search
+tweets, inspect replies, look up users, or monitor a topic before drafting.
+Keep TweetClaw as source-gathering context: record the tweet URLs, handles,
+timestamps, reply context, and engagement signals you used, then create a
+Zernio draft for review before publishing.
+
 ## Usage (CLI)
 
 ```bash
