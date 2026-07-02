@@ -73,6 +73,12 @@ GET /posts?status=draft|published|scheduled&page=1&limit=20
 
 Poll for async platforms (Instagram, TikTok with media) — they timeout on the initial request but complete within ~20s.
 
+## Hermes Tweet Companion
+
+Read `references/hermes-tweet.md` when the user needs Hermes-native X/Twitter
+exploration, tweet reads, account context, or a confirmed action route. Keep
+Zernio Social as the multi-platform scheduling and publishing workflow.
+
 ## Platform Quirks
 
 See `references/platform-quirks.md` for token lifetimes, per-platform constraints, and known limitations.
